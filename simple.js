@@ -551,7 +551,7 @@ async function main () {
   const query = `-- freeze 8
 -- pvalues 1
 
-select * from summary where mins >= 1000
+select * from summary where mins >= 450
 ;
 `
   window.query = query
